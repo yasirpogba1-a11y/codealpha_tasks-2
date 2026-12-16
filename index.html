@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> HelpFlow AI  | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="chat-header">
+            <div class="bot-profile">
+                <div class="bot-avatar">🤖</div>
+                <div>
+                    <h2><h1> HelpFlow AI</h1></h2>
+                    <p><span class="online-dot"></span> Online - Ready to help</p>
+                </div>
+            </div>
+
+            <button id="clearBtn" class="clear-btn" title="Clear Chat">
+                Clear Chat
+            </button>
+        </header>
+
+        <main class="chat-area" id="chatArea">
+
+            <div class="welcome-section">
+                <div class="welcome-icon">👋</div>
+                <h1>Hello! Welcome</h1>
+                <p>
+                    I'm your  HelpFlow AI Ask me anything
+                    about our services. I'm here to help!
+                </p>
+            </div>
+
+            <div class="quick-questions">
+                <p>Frequently Asked Questions:</p>
+
+                <button class="quick-btn" data-question="What services do you offer?">
+                    What services do you offer?
+                </button>
+
+                <button class="quick-btn" data-question="What are your working hours?">
+                    What are your working hours?
+                </button>
+
+                <button class="quick-btn" data-question="How can I contact you?">
+                    How can I contact you?
+                </button>
+
+                <button class="quick-btn" data-question="Where are you located?">
+                    Where are you located?
+                </button>
+            </div>
+
+            <div id="messages"></div>
+
+        </main>
+
+        <footer class="chat-footer">
+            <form id="chatForm">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Type your question here..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="sendBtn">
+                    Send ➤
+                </button>
+            </form>
+
+            <p class="footer-text">
+                Powered by  HelpFlow AI | Intelligent Customer Support
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

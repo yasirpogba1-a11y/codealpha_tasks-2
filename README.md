@@ -1,33 +1,89 @@
+# HelpFlow AI – Intelligent Customer Support Chatbot
 
-Language Translation Tool
-A static multilingual translation page using the public MyMemory free translation endpoint.
+HelpFlow AI is a web-based customer support chatbot designed to help businesses answer frequently asked customer questions quickly and efficiently.
 
-Files
-index.html — accessible two-panel interface
-styles.css — responsive layout and focus/error/loading styles
-script.js — real MyMemory fetch, language selection, validation, swap, character count, and copy behavior
-The language selectors include English, French, Hindi, Spanish, Somali, and many other languages. Choose any source and target language in the selectors; English can be translated to any listed language, and the swap button reverses the selected pair.
+The chatbot provides automated responses to common questions about company information, services, products, pricing, payments, orders, delivery, account registration, refunds, and customer support.
 
-Run locally
-Open index.html directly in a browser, or serve the folder with any static server:
+## Features
 
-python -m http.server 8000
-Then visit http://localhost:8000/.
+- Interactive chatbot interface.
+- Automated responses to customer questions.
+- Frequently Asked Questions (FAQ) database.
+- Keyword-based question matching.
+- Quick question buttons.
+- Welcome messages and greeting responses.
+- Clear Chat functionality.
+- Responsive design for desktop and mobile devices.
+- User-friendly chat interface.
 
-API
-The app requests:
+## Technologies Used
 
-https://api.mymemory.translated.net/get?q=TEXT&langpair=en|fr
-It uses q, langpair, and browser Accept: application/json headers. No API key or secret is used. Source text is sent to MyMemory only when Translate is activated.
+- HTML5 – Structure of the application.
+- CSS3 – Styling and responsive design.
+- JavaScript – Chat functionality and FAQ response system.
 
-The app requires an active internet connection. It does not perform offline translation and does not claim that translations are cached offline.
+## Project Structure
 
-MyMemory limits
-MyMemory's public free service has usage limits and may reject requests with HTTP 429, quota/rate-limit messages, or provider-specific API messages. Not every language pair may be available from the provider. The interface surfaces API errors. Limits and translation quality can vary, so verify important translations. If a request is limited, wait and retry later or reduce request frequency.
+```text
+HelpFlow-AI/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
 
-GitHub Pages
-Push this repository to GitHub.
-Open Settings → Pages.
-Choose the main branch and / (root) as the publishing source.
-Open the generated Pages URL.
-Because this app is a plain static site, no build command or backend deployment is required.
+## How It Works
+
+1. The user opens the HelpFlow AI chatbot.
+2. The user types a question or selects a suggested question.
+3. JavaScript processes the question.
+4. The system searches its predefined FAQ database using keyword matching.
+5. The chatbot displays the corresponding answer.
+6. If no matching answer is found, it displays a default response.
+
+## How to Run Locally
+
+1. Download or clone the project.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` in your browser.
+4. Alternatively, use the VS Code Live Server extension.
+
+## Example Questions
+
+- What services do you offer?
+- What are your working hours?
+- How can I contact you?
+- Where are you located?
+- What payment methods do you accept?
+- How can I track my order?
+- Can I get a refund?
+
+## Current Limitations
+
+HelpFlow AI currently uses a rule-based FAQ system with predefined answers and keyword matching. It does not use a live AI model or external AI API.
+
+Business information and contact details are demonstration examples and should be customized before real-world deployment.
+
+## Project Information
+
+**Project Name:** HelpFlow AI
+
+**Internship:** CodeAlpha AI Internship
+
+**Task:** Task 2 – Chatbot for FAQs
+
+**Developer:** Yasser Abdullahi Mohamed
+
+## Future Improvements
+
+- AI API integration.
+- Natural language understanding.
+- Multilingual customer support.
+- Conversation history.
+- Business-specific FAQ management.
+- Admin dashboard.
+
+---
+
+Developed as part of the CodeAlpha AI Internship Program.
